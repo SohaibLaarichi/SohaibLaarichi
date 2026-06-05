@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/SohaibLaarichi">
-    <img src="https://komarev.com/normal-badge/?username=SohaibLaarichi&style=flat-square&color=41b883&label=Profil+Vues" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=SohaibLaarichi&style=flat-square&color=41b883&label=Profil+Vues" alt="Profile Views" />
   </a>
 </p>
 
@@ -91,8 +91,8 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SohaibLaarichi&show_icons=true&theme=radical&locale=fr" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohaibLaarichi&layout=compact&theme=radical&locale=fr" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=SohaibLaarichi&show_icons=true&theme=radical&locale=fr" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SohaibLaarichi&layout=compact&theme=radical&locale=fr" alt="Top Languages" width="48%" />
 </p>
 
 <p align="center">
