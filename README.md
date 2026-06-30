@@ -26,7 +26,7 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 ## 🛠 Boîte à outils / Technologies
 
 ### 💻 Langages de programmation
-<p align="left">
+<p align="center">
   <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="javascript" />
   </a>
@@ -48,7 +48,7 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 </p>
 
 ### ⚙️ Frameworks & Environnements
-<p align="left">
+<p align="center">
   <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs" />
   </a>
@@ -61,7 +61,7 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 </p>
 
 ### 🗄️ Bases de données
-<p align="left">
+<p align="center">
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql" />
   </a>
@@ -74,7 +74,7 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 </p>
 
 ### 🔧 Outils & DevOps
-<p align="left">
+<p align="center">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="git" />
   </a>
@@ -91,12 +91,12 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=SohaibLaarichi&show_icons=true&theme=radical&locale=fr" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SohaibLaarichi&layout=compact&theme=radical&locale=fr" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=SohaibLaarichi&show_icons=true&theme=radical&locale=fr&hide_border=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SohaibLaarichi&layout=compact&theme=radical&locale=fr&hide_border=true" alt="Top Languages" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SohaibLaarichi&theme=radical" alt="GitHub Streak" width="98%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SohaibLaarichi&theme=radical&hide_border=true" alt="GitHub Streak" width="98%" />
 </p>
 
 ---
@@ -105,7 +105,7 @@ Passionné par la création d'applications web modernes et performantes. J'adore
 
 Je suis toujours ravi d'échanger sur des projets open-source, des opportunités professionnelles ou simplement de discuter de tech.
 
-<p align="left">
+<p align="center">
   <a href="mailto:sohaiblaarichi112@gmail.com">
     <img src="https://img.shields.io/badge/Email-sohaiblaarichi112%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
